@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <!-- <<<<<<<<<< CSS Linked >>>>>>>>>> -->
+    <link rel="stylesheet" href="./../style/home.css"/>
+    <link rel="stylesheet" href="./../style/profile.css"/>
+    <link rel="stylesheet" href="./../assets/bootstrap-5.3.3-dist/css/bootstrap.min.css"/>
+    <!-- <<<<<<<<<< FireBase Link >>>>>>>>>> -->
+    <script defer src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+    <script defer src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+    <script defer src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>    
+    <script defer src="../js/init-firebase.js"></script>
+</head>
+<body onload="onBodyLoaded()">
+
+    <!-- < < < Navbar Started > > > -->
+    <nav class="navbar navbar-dark myNav">
+        <div class="container-fluid">
+          <a class="navbar-brand profileImg" href="./home.html"><img src="" alt="img" id="profileImg"/></a>
+          <button class="navbar-toggler togglerBtn" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="offcanvas offcanvas-end offCanvasBody" tabindex="-1" id="offcanvasDarkNavbar" aria-labelledby="offcanvasDarkNavbarLabel">
+            <div class="offcanvas-header">
+              <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel"><img src="" id="profileImgInner" alt="img" /></h5>
+              <button type="button" class="btn-close btn-close-white myCloseBtnNav" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body">
+              <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                <li class="nav-item">
+                  <a class="nav-link active" aria-current="page" href="./profile.html">Profile</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="./home.html">Home</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#" id="logOut">Log Out</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#" id="deleteAccount">Delete<br/>Your Account</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </nav>
+    <!-- < < < Navbar Closed > > > -->
+
+
+    <!-- < < < Profile Container Started > > > -->
+     <div class="mainContainer">
+        <div class="container">
+            <div class="row">
+              <div class="col profileSec">
+                <div class="profilePhoto"><img src="" id="profilePhoto" alt="img"/></div> <br/>
+                <h5 id="profileName"></h5>
+              </div>
+            </div>
+            <div class="row">
+                <div class="col infoSection">
+                    <div class="mainDiv">
+                        <div class="imgSec"><img src="./../assets/images/man-avatar.png" /></div>
+                        <div class="detailSection" id="userName">Username</div>
+                    </div>
+                    <div class="mainDiv">
+                        <div class="imgSec"><img src="./../assets/images/email.png" /></div>
+                        <div class="detailSection" id="userEmail">Email</div>
+                    </div>
+                    <div class="mainDiv">
+                        <div class="imgSec"><img src="./../assets/images/key.png" /></div>
+                        <div class="detailSection" id="userPassword">Password</div>
+                    </div>
+                </div>
+                <div class="col infoSection">
+                    <div class="mainDiv">
+                        <div class="imgSec"><img src="./../assets/images/location.png" /></div>
+                        <div class="detailSection" id="userLocation">Location</div>
+                    </div>
+                    <div class="mainDiv">
+                        <div class="imgSec"><img src="./../assets/images/man-avatar.png" /></div>
+                        <div class="detailSection" id="userCaste">Caste</div>
+                    </div>
+                    <div class="mainDiv">
+                        <div class="imgSec"><img src="./../assets/images/gender-dysphoria.png" /></div>
+                        <div class="detailSection" id="userGender">Gender</div>
+                    </div>
+                </div>
+                <button type="button" class="btn editProfile" id="editProfileBtn">Edit Profile</button>
+                <button type="button" class="btn goBack" id="goBackBtn">Go Back</button>
+                </div>
+              </div>
+        </div>
+     </div>
+    <!-- < < < Profile Container Closed > > > -->
+
+
+    <!-- < < < JavaScript Linked & Bootstrap > > > -->
+    <script src="./../js/profile.js"></script>
+    <script src="./../assets/bootstrap-5.3.3-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+</body>
+</html>

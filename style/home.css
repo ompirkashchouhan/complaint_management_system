@@ -1,0 +1,254 @@
+@font-face {
+    font-family: Poppins ,sans-serif;
+    src: url('./../assets/fonts/Poppins-Regular.ttf');
+}
+
+body{
+    margin: 0%;
+    padding: 0%;
+    font-family: Poppins ,sans-serif !important;
+    background-color: #f6f6f6 !important;
+}
+
+/* > > > Navbar < < < */
+
+
+.myNav{
+    background-color: #000000cb !important;
+    border-bottom: 0.5px solid white !important;
+}
+
+.profileImg{
+    width: 45px !important;
+    height: 45px !important;
+    border: 2px solid white;
+    padding: 0.5px;
+    text-shadow: 2px 3px 2px #5f5d5d;
+    border-radius: 50%;
+    display: flex;
+    cursor: default;
+    justify-content: center;
+    align-items: center;
+    box-shadow: #b8b5b5cc 0px 2px 4px 0px, #b8b5b5cc 0px 2px 16px 0px !important; 
+}
+
+.myCloseBtnNav{
+    border: none !important;
+    box-shadow: none !important;
+}
+
+#profileImg{
+    width: 100%;
+    border-radius: 50%;
+}
+#profileImgInner{
+    width: 100%;
+    border-radius: 50%;
+    box-shadow: #b8b5b5cc 0px 2px 4px 0px, #b8b5b5cc 0px 2px 16px 0px !important; 
+}
+
+.offCanvasBody{
+    background-color: #000000cb !important;
+}
+
+.togglerBtn{
+    color: white !important;
+    border: none !important;
+}
+
+.togglerBtn:focus{
+    box-shadow: none !important;
+    border: none !important;
+}
+.profileImgInner{
+    width: 35px !important;
+    height: 35px !important;
+    background-color: blueviolet !important;
+    border: 2px solid white !important;
+    border-radius: 50%;
+    display: flex;
+    text-shadow: 2px 3px 2px #5f5d5d;
+    color: white;
+    align-items: center;
+    font-size: 13px;
+    cursor: default;
+    justify-content: center;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px !important;
+}
+
+/* < < < LOADER STARTED > > > */
+
+#loader {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1000;
+}
+#content{
+    opacity: 1;
+    transition: opacity 0.5s;
+}
+.hidden{
+    opacity: 0.5;
+}
+  
+.loader {
+    width: 50px;
+    aspect-ratio: 1;
+    display: grid;
+    border: 4px solid #0000;
+    border-radius: 50%;
+    border-color: #969696 #0000;
+    animation: l16 1s infinite linear;
+  }
+  .loader::before,
+  .loader::after {    
+    content: "";
+    grid-area: 1/1;
+    margin: 2px;
+    border: inherit;
+    border-radius: 50%;
+  }
+  .loader::before {
+    border-color: #a855f7 #0000;
+    animation: inherit; 
+    animation-duration: .5s;
+    animation-direction: reverse;
+  }
+  .loader::after {
+    margin: 8px;
+  }
+  @keyframes l16 { 
+    100%{transform: rotate(1turn)}
+  }
+
+/* < < < LOADER CLOSED > > > */
+
+
+/* > > > Add Complaint Section < < < */
+
+.mainAddComplaint{
+    padding-top: 50px !important;
+}
+
+.addComplaintDetails{
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid gray;
+    padding-bottom: 20px;
+}
+
+
+#addBtn{
+    outline: none;
+    border: none;
+    width: 90px;
+    background-color: #000000cb;
+    color: white;
+    font-size: 15px;
+    border-radius: 5px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+/* > > > Dynamic Complaint Started < < < */
+
+.myContainer{
+    margin-bottom: 0% !important;
+    padding-top: 25px !important;
+}
+
+.complaintDetails{
+    display: flex;
+    border: 1px solid gray;
+    background-color: white;
+    border-left: 3px solid #a855f7;
+    padding: 10px;
+    padding-bottom: 20px;
+    transition: 0.9s;
+}
+.complaintDetails:hover{
+    background-color: #a955f713;
+}
+.imageSec{
+    margin-right: 10px;
+}
+
+#complainurlImg{
+    width: 100px;
+    height: 100px;
+    border: 2px solid #a855f7;
+    border-radius: 5px;
+}
+
+.titleBtnSec{
+    width: 100%;
+}
+
+.titleDeleteSec{
+    display: flex;
+    justify-content: space-between;
+}
+#deleteIcon{
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+.editDateSec{
+    display: flex;
+    justify-content: space-between;
+}
+#editIcon{
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+#complanDesc{
+    text-align: justify;
+    width: 100%;
+    overflow: hidden;
+    font-size: 12px;
+}
+
+#complainDate{
+    font-weight: 800;
+    font-size: 13px;
+}
+#complainOwner{
+    font-weight: 800;
+    font-size: 13px;
+}
+
+/* > > > Dynamic Complaint Closed < < < */
+
+
+
+@media only screen and (max-width: 575px) {
+    .rowsMain {
+        display: flex !important;
+        flex-direction: column !important;
+    }
+  }
+
+@media only screen and (max-width: 425px) {
+    #complainDate,#complainOwner{
+        font-size: 11px;
+    }
+  }
+
+@media only screen and (max-width: 425px) {
+    #complainTitle{
+        font-size: 15px;
+        text-transform: capitalize;
+    }
+  }
+
+@media only screen and (max-width: 320px) {
+    .editDateSec{
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+    }
+  }

@@ -1,0 +1,130 @@
+@font-face {
+    font-family: Poppins ,sans-serif;
+    src: url('./../assets/fonts/Poppins-Regular.ttf');
+}
+
+body{
+    margin: 0%;
+    padding: 0%;
+    font-family: Poppins ,sans-serif;
+    background-color: #000000cb !important;
+    display: flex;
+    justify-content: center;
+}
+
+.containerMain{
+    width: 700px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    border-radius: 5px;
+    margin-top: 80px;
+    box-shadow: #b8b5b5cc 0px 2px 4px 0px, #b8b5b5cc 0px 2px 16px 0px !important; 
+}
+.firstImageSec{
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center;
+}
+.firstImageSec h5{
+    margin-top: 5px;
+}
+#profileImg{
+    width: 115px;
+    height: 115px;
+    margin-top: 10px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 50px;
+    text-shadow: 4px 3px 0px #00000050;
+    background-color: #000000cb;
+    box-shadow: rgba(88, 86, 86, 0.4) 0px 4px 12px;
+    border: 2px solid rgb(224, 214, 214);
+}
+#profileImage{
+    width: 100%;
+    border-radius: 50%;
+    padding: 0.5px;
+}
+.secondDetailsSec{
+    display: flex;
+    flex-direction: column;
+    padding-top: 15px;
+    line-height: 2.1;
+}
+.secondDetailsSec input:focus{
+    box-shadow: none !important;
+    border: 2px solid #a855f7 !important;
+}
+.secondDetailsSec select:focus{
+    box-shadow: none !important;
+    border: 2px solid #a855f7 !important;
+}
+.thirdDetailsSec{
+    display: flex;
+    flex-direction: column;
+    padding-top: 15px;
+    line-height: 2.2;
+}
+.thirdDetailsSec input:focus{
+    box-shadow: none !important;
+    border: 2px solid #a855f7 !important;
+}
+.thirdDetailsSec select:focus{
+    box-shadow: none !important;
+    border: 2px solid #a855f7 !important;
+}
+.containerMain label{
+    font-size: 12px;
+    font-weight: 500;
+}
+.containerMain span{
+    font-size: 15px;
+    font-weight: normal;
+}
+
+#updateBtn{
+    background-color: #000000cb !important;
+    margin-bottom: 5px !important;
+    margin-top: 15px;
+    border: none !important;
+}
+#updateBtn:hover{
+    background-color: #000000bb !important;
+} 
+#goBackBtn{
+    background-color: #000000cb !important;
+}
+#goBackBtn:hover{
+    background-color: #000000bb !important;
+}
+#deleteBtn{
+    width: 50%;
+}
+
+#errorMsg{
+    color: red;
+    width: 100%;
+    line-height: 1.2;
+    text-transform: capitalize;
+}
+
+@media only screen and (max-width: 575px) {
+    .myRow{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+  }
+
+@media only screen and (max-width: 728px) {
+    .containerMain{
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+  }

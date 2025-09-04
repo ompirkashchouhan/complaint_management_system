@@ -1,0 +1,115 @@
+@font-face {
+    font-family: Poppins ,sans-serif;
+    src: url('./../assets/fonts/Poppins-Regular.ttf');
+}
+
+body{
+    margin: 0%;
+    padding: 0%;
+    font-family: Poppins ,sans-serif;
+    background-color: #000000cb !important;
+}
+
+.mainContainer{
+    width: 45%;
+    margin: 60px auto;
+    padding: 15px;
+    box-shadow: #b8b5b5cc 0px 2px 4px 0px, #b8b5b5cc 0px 2px 16px 0px !important; 
+    background-color: white;
+    border-radius: 4px;
+}
+.profileSec{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-bottom: 40px;
+    align-items: center;
+}
+.profilePhoto{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: 2px solid #000000cb;
+    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.7), 0 1px 1px 0 rgba(0, 0, 0, 0.11) !important;
+    text-shadow: 4px 4px 0px grey;
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+}
+.profilePhoto > img{
+    width: 100%;
+    padding: 2px;
+    border-radius: 50%;
+}
+#profileImg{
+    width: 100%;
+    border-radius: 50%;
+}
+#profileImgInner{
+    width: 45px;
+    border-radius: 50%;
+}
+
+.myCloseBtnNav{
+    border: none !important;
+    box-shadow:  none !important;
+}
+.infoSection{
+    display: flex;
+    flex-direction: column;
+    line-height: 4.5;
+}
+
+.infoSection img{
+    width: 35px;
+    height: 35px;
+    border: 1px solid gray;
+    border-radius: 50%;
+    padding: 6px;
+    transition: 0.5s ease-in-out;
+}
+.infoSection img:hover{
+    box-shadow: #9c9c9ccc 0px 2px 4px 0px, #9c9c9ccc 0px 2px 16px 0px !important; 
+}
+
+.mainDiv{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+.detailSection{
+    width: 60%;
+    line-height: 1.2 !important;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.editProfile{
+    background-color: #000000cb !important;
+    color: white !important;
+}
+.editProfile:hover{
+    background-color: #000000bb !important;
+}
+.goBack{
+    margin-top: 5px !important;
+    background-color: #000000cb !important;
+    color: white !important;
+}
+.goBack:hover{
+    background-color: #000000bb !important;
+}
+
+@media only screen and (max-width: 858px) {
+    .mainContainer {
+        width: 80% !important;
+    }
+  }
+
+@media only screen and (max-width: 580px) {
+    .mainContainer {
+        width: 95% !important;
+    }
+  }
